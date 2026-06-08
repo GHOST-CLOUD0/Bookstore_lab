@@ -6,6 +6,14 @@ This scenario should encompass all of the topics provided in the module. Now tha
 
 You are tasked with building two different classes to aid with representing and modeling a bookstore. First will be a book object to allow for reading an online book and the second will be a coffee object as another object carried by the store. Both objects will have several attributes and functions to be called. 
 
+## Project Functionality
+
+This project models a simple bookstore using Python classes. It includes a `Book` class and a `Coffee` class to represent items and actions within the bookstore.
+
+The `Book` class stores a book title and page count. It validates that the page count is an integer and includes a `turn_page()` method that prints a page-turning message.
+
+The `Coffee` class stores a coffee size and price. It validates that the size is `Small`, `Medium`, or `Large`, and includes a `tip()` method that prints a tip message and increases the coffee price by 1.
+
 ## Tools & Resources
 
 * [GitHub Repo](https://github.com/learn-co-curriculum/python-oop1-lab)
@@ -144,3 +152,6 @@ Before you submit your solution, you need to save your progress with git.
   * Click on + Create Submission. Connect your repository for this lab.
   * For additional information on submitting assignments in CodeGrade: [Getting Started in Canvas](https://help.codegrade.com/for-students/getting-started/getting-started-in-canvas)
 
+## Completed Work
+
+![Passing tests](assets/Screenshot.png)
